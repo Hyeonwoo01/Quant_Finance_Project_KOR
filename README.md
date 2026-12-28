@@ -9,6 +9,10 @@
 
 ![tests](https://github.com/Hyeonwoo01/Quant_Finance_Project_KOR/actions/workflows/tests.yml/badge.svg)
 
+## 직접 한 일과 AI가 한 일
+
+무엇을 예측하고 어떤 자료를 쓸지 정하고, 합격 기준을 확정하고, 결과를 해석하는 일은 직접 했습니다. 코드는 Claude Code로 작성했습니다.
+
 ## 기능
 
 | 탭 | 내용 |
